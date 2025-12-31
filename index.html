@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="screen active" id="screen-intro">
+            <h1>Hey Princess</h1>
+            <p>I made this for you...</p>
+            <button class="btn" onclick="startExperience()">Scan This ✨</button>
+        </div>
+
+        <div class="screen" id="screen-photo">
+            <h1>Our 2025</h1>
+            <div class="photo-frame">
+                <img src="https://images.unsplash.com/photo-1516589174184-c68526514b4c?q=80&w=1000" alt="Us">
+            </div>
+            <button class="btn" onclick="nextScreen('final')">Go to 2026 ➜</button>
+        </div>
+
+        <div class="screen" id="screen-final">
+            <h1 style="font-size: 5rem;">2026</h1>
+            <p>Happy New Year, My Love!</p>
+            <button class="btn" onclick="createFirework(window.innerWidth/2, window.innerHeight/2)">Celebrate! 🎇</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

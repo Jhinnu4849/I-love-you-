@@ -1,0 +1,120 @@
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Sacramento&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b011d;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    color: white;
+}
+
+/* App Container */
+.container {
+    width: 100%;
+    max-width: 414px; /* Standard Mobile Width */
+    height: 100vh;
+    background: linear-gradient(180deg, #1a0a2e 0%, #0b011d 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(0,0,0,0.8);
+}
+
+/* Screen Transitions */
+.screen {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+    transition: 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0;
+    transform: scale(0.9);
+    pointer-events: none;
+}
+
+.screen.active {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: all;
+}
+
+/* Visual Elements */
+h1 {
+    font-family: 'Sacramento', cursive;
+    font-size: 3.5rem;
+    color: #ff4d6d;
+    text-shadow: 0 0 15px rgba(255, 77, 109, 0.5);
+    margin-bottom: 15px;
+}
+
+.photo-frame {
+    width: 280px;
+    height: 350px;
+    background: #fff;
+    padding: 15px 15px 40px 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transform: rotate(-3deg);
+    margin-bottom: 30px;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/* Buttons */
+.btn {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: 0.3s;
+}
+
+.btn:active {
+    transform: scale(0.9);
+}
+
+/* Animations: Hearts */
+.heart {
+    position: absolute;
+    bottom: -50px;
+    pointer-events: none;
+    animation: floatUp var(--duration) linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) translateX(var(--drift));
+        opacity: 0;
+    }
+}
+
+/* Animations: Firecrackers */
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    pointer-events: none;
+}
